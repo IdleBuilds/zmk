@@ -1,0 +1,12 @@
+file_format: "1"
+id: dinkey34
+name: Dinkey 34
+type: shield
+url: https://github.com/IdleBuilds/Dinkey
+requires: [pro_micro]
+features:
+  - keys
+  - studio
+siblings:
+  - dinkey34_left
+  - dinkey34_right
